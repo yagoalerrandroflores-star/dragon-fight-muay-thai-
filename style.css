@@ -1,0 +1,316 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #111;
+    color: white;
+    font-family: Arial, sans-serif;
+}
+
+header {
+    background-color: #1a1a1a;
+    text-align: center;
+    padding: 30px;
+    border-bottom: 3px solid red;
+}
+
+header h1 {
+    color: #e60000;
+    font-size: 40px;
+    font-weight: bold;
+}
+
+header p {
+    color: white;
+    letter-spacing: 5px;
+}
+nav {
+    margin-top: 25px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 0 15px;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: red;
+}
+#inicio {
+    text-align: center;
+    padding: 100px 20px;
+    background-color: #181818;
+}
+
+#inicio h2 {
+    color: red;
+    font-size: 38px;
+    margin-bottom: 15px;
+}
+
+#inicio h3 {
+    font-size: 25px;
+    margin-bottom: 20px;
+}
+
+#inicio p {
+    font-size: 17px;
+    line-height: 1.6;
+    margin-bottom: 30px;
+}
+
+#inicio button {
+    background-color: red;
+    color: white;
+    border: none;
+    padding: 15px 30px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+#inicio button:hover {
+    background-color: darkred;
+}
+#treinos {
+    text-align: center;
+    padding: 70px 20px;
+}
+
+#treinos h2 {
+    color: red;
+    margin-bottom: 35px;
+    font-size: 30px;
+}
+
+.treinos-container {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.treino {
+    background-color: #222;
+    border: 1px solid red;
+    padding: 30px;
+    width: 250px;
+    border-radius: 8px;
+}
+
+.treino h3 {
+    color: red;
+    margin-bottom: 15px;
+}
+
+.treino p {
+    line-height: 1.5;
+}
+#horarios {
+    text-align: center;
+    padding: 70px 20px;
+}
+
+#horarios h2 {
+    color: red;
+    margin-bottom: 30px;
+}
+
+table {
+    margin: auto;
+    border-collapse: collapse;
+    width: 80%;
+    max-width: 500px;
+}
+
+th, td {
+    border: 1px solid red;
+    padding: 15px;
+}
+
+th {
+    background-color: #a00000;
+}
+
+td {
+    background-color: #222;
+}
+#contato {
+    text-align: center;
+    padding: 70px 20px;
+}
+
+#contato h2 {
+    color: red;
+    margin-bottom: 30px;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    max-width: 400px;
+    margin: auto;
+}
+
+input {
+    padding: 15px;
+    background: #222;
+    border: 1px solid red;
+    color: white;
+    border-radius: 5px;
+}
+
+form button {
+    padding: 15px;
+    background: red;
+    color: white;
+    border: none;
+    cursor: pointer;
+    font-weight: bold;
+}
+footer {
+    background-color: #1a1a1a;
+    border-top: 3px solid red;
+    text-align: center;
+    padding: 30px;
+    margin-top: 40px;
+}
+
+footer h2 {
+    color: red;
+    margin-bottom: 10px;
+}
+
+footer p {
+    margin: 8px;
+    color: #ccc;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+@media (max-width: 600px) {
+
+    header {
+        padding: 20px 10px;
+    }
+
+    header h1 {
+        font-size: 30px;
+    }
+
+    nav a {
+        display: inline-block;
+        margin: 8px;
+    }
+
+    #inicio {
+        padding: 70px 15px;
+    }
+
+    #inicio h2 {
+        font-size: 28px;
+    }
+
+    #inicio h3 {
+        font-size: 21px;
+    }
+
+    .treino {
+        width: 100%;
+        max-width: 300px;
+    }
+
+    table {
+        width: 100%;
+    }
+
+    form {
+        width: 100%;
+    }
+
+    input {
+        width: 100%;
+    }
+
+    footer {
+        padding: 25px 10px;
+    }
+}
+
+.botao-experimente {
+    display: inline-block;
+    background-color: red;
+    color: white;
+    text-decoration: none;
+    padding: 15px 30px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.botao-experimente:hover {
+    background-color: darkred;
+}
+nav a:focus-visible,
+button:focus-visible,
+.botao-experimente:focus-visible,
+input:focus-visible {
+    outline: 3px solid white;
+    outline-offset: 4px;
+}
+.treino {
+    transition: transform 0.3s, border-color 0.3s;
+}
+
+.treino:hover {
+    transform: translateY(-5px);
+    border-color: white;
+}
+input:focus {
+    border-color: white;
+    outline: 2px solid red;
+}
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 20px;
+}
+.treino {
+    transition: transform 0.3s, border-color 0.3s;
+}
+
+.treino:hover {
+    transform: translateY(-5px);
+    border-color: white;
+}
+input:focus {
+    border-color: white;
+    outline: 2px solid red;
+}
+/* RESPONSIVIDADE */
+@media (max-width: 768px) {
+
+    body {
+        overflow-x: hidden;
+    }
+    h1 {
+    font-size: 32px;
+}
+
+h2 {
+    font-size: 25px;
+}
+
+p {
+    font-size: 14px;
+}
+img {
+    max-width: 100%;
+    height: auto;
+}
+}
